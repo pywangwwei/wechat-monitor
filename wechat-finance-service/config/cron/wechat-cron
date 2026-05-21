@@ -1,0 +1,5 @@
+# 每30分钟拉取一次企业微信群消息
+*/30 * * * * root cd /app && python3 /app/src/fetch_messages.py >> /app/data/fetch.log 2>&1
+
+# 每天凌晨0点分析今天的消息并发送报告
+0 0 * * * root cd /app && python3 /app/src/analyze_and_report.py >> /app/data/analysis.log 2>&1

@@ -1,0 +1,46 @@
+# 敏感信息
+*.pem
+config.json
+email_config.json
+.env
+
+# 二进制文件
+*.so
+*.so.*
+*.dylib
+*.bak
+*.bak.*
+
+# 编译产物
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 数据/日志
+data/
+report_*.txt
+send_log_*
+night_summary_*
+fixed_customer_summary_*
+48hour_summary_*
+enhanced_48hour_summary_*
+summary_report_*
+final_customer_report*
+customer_group_report_*
+*.json
+!requirements.txt
+!package.json
+
+# 测试编译产物
+test_decrypt
+test_decrypt_v3
+
+# 临时/测试文件
+*.bak
+*.bak.*
+*.cpp
+*.c
+*.so*
+*.dylib
+test_decrypt*
+glibc_compat*
